@@ -1,0 +1,19 @@
+# Videos / outputs
+*.mp4
+*.mov
+*.avi
+SadTalker_Videos/
+
+# Model weights / checkpoints
+*.pth
+*.pth.tar
+*.pt
+*.bin
+*.onnx
+checkpoints/
+SadTalker_Models/
+
+# Caches
+_pycache_/
+*.ipynb_checkpoints/
+*.log
